@@ -124,7 +124,8 @@ static const char *const factory_names[FACTORY] = {
 
 static void side_default(side_t *s, int side)
 {
-    *s = (side_t){0};
+    static const side_t zero;
+    *s = zero;
     s->engine = 0; s->timbre = 30; s->mod = 40; s->cutoff = side ? 70 : 45;
     s->reso = side ? 15 : 35; s->drive = side ? 10 : 25; s->level = side ? 80 : 90; s->octave = side ? 1 : -1;
     s->attack = side ? 30 : 2; s->decay = side ? 55 : 40; s->sustain = side ? 70 : 30; s->release = side ? 60 : 30;
@@ -147,7 +148,8 @@ static void prog_set(chords_t *c, const int8_t (*p)[3], uint32_t n, uint8_t rate
 
 static void factory_make(uint32_t i, patch_t *p, chords_t *c)
 {
-    *p = (patch_t){0};
+    static const patch_t zero;
+    *p = zero;
     side_default(&p->s[HL], HL);
     side_default(&p->s[HR], HR);
     p->logic_on = 1; p->method = LM_SORT; p->l_rate = 2; p->l_length = 8; p->l_range = 1; p->l_hits = 5; p->l_gate = 55;
@@ -884,7 +886,7 @@ static void draw_time(void)
     int32_t cx = 56, cy = 40, r = 34;
     cv_rect(cx - r - 6, cy, 2 * r + 12, 1, C_OFF);   /* the horizon */
     for (int32_t a = 0; a < 64; a++) {
-        uint32_t ph = (uint32_t)a * 0x02000000u;     /* 0 .. half a turn */
+        uint32_t ph = (uint32_t)a << 25;            /* 0 .. half a turn */
         cv_pset(cx - r * sinq(ph + 0x40000000u) / 32767, cy - r * sinq(ph) / 32767, C_RULE);
     }
     /* the sun: noon at the top, midnight below the horizon */

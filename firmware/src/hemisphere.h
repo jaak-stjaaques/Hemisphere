@@ -562,7 +562,7 @@ static int32_t chord_was = -2;
 
 static void chord_direct(void)                  /* a generator that is off: the chord plays straight (a bass, a pad) */
 {
-    int32_t c = chord_now;
+    int32_t c = chords_playing && clk_run ? chord_now : -1;   /* (stopped: the chord lets go) */
     if (c == chord_was) return;
     chord_was = c;
     for (uint32_t i = 0; i < RV; i++) if (rvc[i].id == 0xFE && rvc[i].stage != ST_OFF) rvc[i].stage = ST_RELEASE;
