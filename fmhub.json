@@ -1,0 +1,12 @@
+{
+  "what": "Two minds that hear what you play. The LEFT counts: a bass voice whose generator turns your notes into a line on the grid by a rule (Euclid, primes, Fibonacci, binary, Gray code, Rule 30 / 90, Thue-Morse). The RIGHT dreams: four voices that improvise on the same notes (a melody, chords, answers, the left upside down), with a memory and rubato. Between them a bridge (duck, spark, glow, learn), a day that puts the left to sleep, each mind on the opposite side. One finger is a chord; every preset brings its progression.",
+  "kinds": [
+    "synth",
+    "generative"
+  ],
+  "play": "https://joakimeriksson.github.io/fm1-emu/",
+  "cheat": "https://github.com/jaak-stjaaques/Hemisphere/blob/main/docs/OPERATOR-MANUAL.md",
+  "image": "docs/screenshots/brain.png",
+  "color": "#F0C468",
+  "sounds": "presets"
+}

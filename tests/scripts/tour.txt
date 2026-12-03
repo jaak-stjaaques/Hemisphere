@@ -1,0 +1,43 @@
+# HEMISPHERE: a tour. tests/run_host.sh tests/scripts/tour.txt
+# One finger (C4: a chord in A minor), both minds at work; PLAY plays WAKING STATE's chords; every page once.
+500 keys 0x80
+3000 shot
+5500 keys 0
+6000 btn 12
+9000 shot
+9100 btn 8
+10000 shot
+10100 btn 8
+11000 shot
+11100 btn 6
+11500 shot
+11600 btn 6
+12000 shot
+12100 btn 6
+12500 shot
+12600 btn 4
+13000 shot
+13100 btn 5
+13500 shot
+13600 btn 10
+14500 shot
+14600 btn 10
+15000 shot
+15100 btn 10
+16000 shot
+16100 btn 11
+16500 shot
+16600 btn 11
+17000 shot
+17100 btn 2
+17500 shot
+17600 btn 7
+18000 shot
+18100 btn 8
+18200 enc 6 2
+22000 shot
+22100 enc 6 1
+26000 shot
+26100 enc 0 -6
+29000 shot
+29500 end

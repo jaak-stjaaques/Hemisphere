@@ -1,0 +1,49 @@
+# HEMISPHERE: playing it. HOLD and one-finger chords, LOGIC off (the left plays straight), REC four chords with a
+# rest, PLAY them, the GRID from the keys, KEYS: SPLIT
+300 btn 3
+500 keys 0x80
+600 keys 0
+3000 shot
+3100 keys 0x10
+3200 keys 0
+5000 shot
+5100 btn 10
+5300 btndown 10
+6100 btnup 10
+6500 shot
+7000 btn 13
+7100 keys 0x80
+7300 keys 0
+7400 keys 0x400
+7600 keys 0
+7700 btn 3
+7800 keys 0x4000
+8000 keys 0
+8100 keys 0x2000
+8150 keys 0x2020
+8250 keys 0
+8400 btn 13
+8500 shot
+8600 btn 12
+11000 shot
+11100 btn 11
+11200 keys 0x1
+11250 keys 0
+11300 keys 0x2
+11350 keys 0
+11400 keys 0x2
+11450 keys 0
+11500 keys 0x2
+11550 keys 0
+12000 shot
+12100 btn 7
+12200 enc 4 2
+12300 btn 3
+12400 keys 0x4000001
+13500 shot
+13600 btn 8
+15000 shot
+15100 btn 7
+15200 btn 7
+15500 shot
+16000 end

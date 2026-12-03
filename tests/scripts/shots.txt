@@ -1,0 +1,34 @@
+# HEMISPHERE: the README's screens (docs/screenshots). WAKING STATE, one finger held, then its chords played.
+1000 shot
+2000 btn 3
+2100 keys 0x80
+2200 keys 0
+7000 shot
+7100 btn 8
+9000 shot
+9100 btn 8
+9500 shot
+9600 btn 6
+10000 shot
+10100 btn 6
+10200 btn 6
+10600 shot
+10700 btn 10
+13000 shot
+13100 btn 10
+13200 btn 10
+17000 shot
+17100 btn 12
+17200 btn 11
+22000 shot
+22100 btn 11
+23000 shot
+23100 btn 4
+23500 shot
+23600 btn 5
+24000 shot
+24100 btn 2
+24400 shot
+24500 btn 7
+24800 shot
+25000 end
