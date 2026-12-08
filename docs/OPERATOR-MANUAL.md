@@ -2,26 +2,9 @@
 
 HEMISPHERE 0.1 for the M‑VAVE FM‑1. Two minds that hear what you play.
 
-## Start here (one minute)
+## The idea in one minute
 
-<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen"></p>
-
-1. Switch it on and **press one key**. Each key plays a whole chord from the scale (A minor at first), and the music
-   starts right away. The **left** brain plays a bassline on the grid. The **right** brain improvises a melody above
-   it.
-2. Press **SEL** to **hold** the chord, then take your hand away. Press another key and the new chord replaces the old
-   one. Press SEL again to let go.
-3. **Turn the SELECT knob** (the big one). Turn it left to hear only the logical left brain, and right to hear only
-   the dreaming right brain.
-4. Turn **PRESETS** to try another mind, and press **PLAY**. Every preset comes with its own chord progression.
-5. **Hold EDIT** to get a new random sound for the hemisphere you are looking at.
-
-You can't play a wrong note: every key, every MIDI note and everything the two minds play is in the scale.
-
-The colours on the screen are the brain's: **cyan** is the left (logic), **rose** is the right (dream), and **gold** is
-the bridge between them.
-
-## The idea
+<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: a brain as a dome, the left half a cyan grid, the right half rose waves; LEFT COUNTS, RIGHT DREAMS"></p>
 
 You play one thing. Two hemispheres hear it, and each one makes something different of it.
 
@@ -39,6 +22,23 @@ dreams more, louder and deeper in the hall.
 
 **LATERAL**: a brain moves the opposite hand, so here each hemisphere plays on the opposite side. The left mind sounds
 on the right, and the right mind on the left.
+
+## Start here (one minute)
+
+1. Switch it on and **press one key**. Each key plays a whole chord from the scale (A minor at first), and the music
+   starts right away. The **left** brain plays a bassline on the grid. The **right** brain improvises a melody above
+   it.
+2. Press **SEL** to **hold** the chord, then take your hand away. Press another key and the new chord replaces the old
+   one. Press SEL again to let go.
+3. **Turn the SELECT knob** (the big one). Turn it left to hear only the logical left brain, and right to hear only
+   the dreaming right brain.
+4. Turn **PRESETS** to try another mind, and press **PLAY**. Every preset comes with its own chord progression.
+5. **Hold EDIT** to get a new random sound for the hemisphere you are looking at.
+
+You can't play a wrong note: every key, every MIDI note and everything the two minds play is in the scale.
+
+The colours on the screen are the brain's: **cyan** is the left (logic), **rose** is the right (dream), and **gold** is
+the bridge between them.
 
 ## The buttons
 
