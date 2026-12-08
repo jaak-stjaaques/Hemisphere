@@ -132,7 +132,11 @@ Each engine names its own TIMBRE and MOD:
 
 <br clear="right">
 
+<p align="center"><img src="screenshots/right.png" width="240" alt="RIGHT WASH: five saws, a chorus of them"> <img src="screenshots/left2.png" width="240" alt="LEFT 2: the left filter curve, OCTAVE, GLIDE, DRIVE and KEY TRACK"> <img src="screenshots/right2.png" width="240" alt="RIGHT 2: the right filter curve"></p>
+
 ## ENV
+
+<p align="center"><img src="screenshots/env.png" width="240" alt="ENV LEFT: the left mind's envelope"> <img src="screenshots/env-right.png" width="240" alt="ENV RIGHT: the right mind's envelope"> <img src="screenshots/env-filter.png" width="240" alt="FILTER ENV: how each filter envelope opens and closes"></p>
 
 There are three pages:
 - **LEFT**: ATTACK, DECAY, SUSTAIN, RELEASE.
@@ -141,6 +145,8 @@ There are three pages:
   (L DECAY, R DECAY).
 
 ## LFO
+
+<p align="center"><img src="screenshots/lfo.png" width="240" alt="LFO LEFT: the wave on CUTOFF"> <img src="screenshots/lfo-right.png" width="240" alt="LFO RIGHT: the right mind's wave"> <img src="screenshots/lfo-link.png" width="240" alt="LFO LINK: MIRROR, SYNC and the two LFOs on or off"></p>
 
 There are three pages: **LEFT**, **RIGHT** and **LINK**. **Hold LFO** turns the LFO on or off (on LINK: MIRROR).
 
@@ -247,6 +253,8 @@ box per chord, named.
 
 ## FX
 
+<p align="center"><img src="screenshots/fx.png" width="240" alt="FX MIX: ECHO, TIME, HALL and SIZE"> <img src="screenshots/fx-sends.png" width="240" alt="FX SENDS: how much each mind sends to the echo and the hall"> <img src="screenshots/fx-colour.png" width="240" alt="FX COLOUR: FEEDBACK, CHORUS, DRIVE and DAMP"></p>
+
 There are three pages:
 - **MIX**: ECHO, TIME (1/32 .. 1/4 dotted), HALL, SIZE.
 - **SENDS**: how much each mind sends to each effect (L ECHO, R ECHO, L HALL, R HALL). At night the right sends more
@@ -254,6 +262,8 @@ There are three pages:
 - **COLOUR**: FEEDBACK, CHORUS (the right's), DRIVE (warmth on everything), DAMP (the hall's).
 
 ## GLO
+
+<p align="center"><img src="screenshots/glo.png" width="240" alt="GLOBAL: the key and scale on a keyboard, KEY, SCALE, KEYS and TEMPO"> <img src="screenshots/midi.png" width="240" alt="MIDI: CH IN, L OUT, R OUT and SYNC"></p>
 
 There are two pages:
 - **GLOBAL**: KEY, SCALE (48 of them), KEYS, TEMPO. On this page a key you press sets the KEY. KEYS is one of:

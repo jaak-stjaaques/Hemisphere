@@ -1,4 +1,6 @@
-# HEMISPHERE: the README's screens (docs/screenshots). WAKING STATE, one finger held, then its chords played.
+# HEMISPHERE: the screens of docs/screenshots. WAKING STATE, one finger held, then its chords played.
+# Then every other page: GLO MIDI 25200, RIGHT 2 26400, LEFT 2 27600, ENV RIGHT 28800, FILTER ENV 29400,
+# LFO RIGHT 30600, LFO LINK 31200, FX SENDS 32400, FX COLOUR 33000
 1000 shot
 2000 btn 3
 2100 keys 0x80
@@ -31,4 +33,32 @@
 24400 shot
 24500 btn 7
 24800 shot
-25000 end
+24900 btn 7
+25200 shot
+25500 btn 6
+25800 shot
+26100 btn 6
+26400 shot
+26700 btn 6
+27000 shot
+27300 btn 6
+27600 shot
+27900 btn 4
+28200 shot
+28500 btn 4
+28800 shot
+29100 btn 4
+29400 shot
+29700 btn 5
+30000 shot
+30300 btn 5
+30600 shot
+30900 btn 5
+31200 shot
+31500 btn 2
+31800 shot
+32100 btn 2
+32400 shot
+32700 btn 2
+33000 shot
+33100 end
